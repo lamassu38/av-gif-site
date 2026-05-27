@@ -1,0 +1,148 @@
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: linear-gradient(
+    135deg,
+    #E8B129,
+    #D1392D,
+    #233FA2
+    );
+    color: #FFF8E7;
+    background-size: 400% 400%;
+    animation: gradientShift 12s ease infinite;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#bff-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #EFB0C9;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: #D1392D;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #D1392D;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/caine.webp");
+    background-size: cover;
+    
+    transition: all 0.4s ease;
+}
+
+#gift-img-your-food:hover {
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHlpZzRnMDA3bG5mN2o5cjk5ZHBvODRtOWFra3drODdkaW82aXByNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zEIOLYJmQnpeM/giphy.gif");
+}
+
+#gift-img-guest:hover {
+    background-image: url("https://usagif.com/wp-content/uploads/gify/16-the-amazing-digital-pomni-running-usagif.gif");
+}
+
+#gift-img-surprise:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXlmM296aTRia2ZhbGRodnhmem1iNXQyazg2YWFmMnBjOHAxZHU3dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LmOVPrJ9tfn9EiBD1Q/giphy.gif");
+}
+
+#gift-img-outfit:hover {
+    background-image: url("images/pomni_kawaii_glitch.gif");
+}
+
+#gift-img-food:hover {
+    background-image: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDhxc3NqM2E3MDk5czF3MGltNzBiaTQ0dGRueHFtcGx1bXp6MWczNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HU6hWEApxYTgQ/giphy.gif");
+}
+
+.video-gift:hover .hover-video {
+     opacity: 1;
+}
+
+.video-gift {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background-image: url("images/caine.webp");
+
+    background-size: cover;
+}
+.hover-video {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+    
+    object-fit: cover;
+
+    border: none;
+
+    opacity: 0;
+
+    transition: opacity 0.5s ease;
+
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/

@@ -1,0 +1,96 @@
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div id="header">
+            <h1>Today is Verosky's birthday 🎉</h1>
+            <img id="bff-img" src="images/verosky.jpeg">
+            <h2 id="bday-age">12 years old</h2>
+            <h4 id="bday-date">28.10.2014</h4>
+            <p class="intro-text">
+                The Most Chaotic Birthday Party Game is about to start
+            </p>
+        </div>
+        
+        <div class="gift-section">
+            <h2 class="gift-title">The chaos gods Caine selected your birthday outfit 👗, Would you like to use it?</h2>
+            <div class="gift-img" id="gift-img-outfit"></div>
+        </div>
+        
+          <div class="gift-section">
+            <h2 class="gift-title">This guest just arrived uninvited... let them in? 🚪👀</h2>
+            <div class="gift-img" id="gift-img-guest"></div>
+        </div>
+        
+        <div class="gift-section">
+            <h2 class="gift-title">Nobody knows what's inside this gift... open it? 🎁</h2>
+            <div class="gift-img" id="gift-img-surprise"></div>
+        </div>
+        
+         <div class="gift-section">
+            <h2 class="gift-title">Would you risk eating this mysterious food? 🍕☠️</h2>
+            <h3 class="gift-hint">(Hover over the gift if you dare)</h3>
+            <div class="gift-img" id="gift-img-your-food"></div>
+        </div>
+        
+         <div class="gift-section">
+            <h2 class="gift-title">Your guests are waiting for dinner... serve this meal? 🍽️</h2>
+            <div class="gift-img" id="gift-img-food"></div>
+        </div>
+        
+         <div class="gift-section">
+            <h2 class="gift-title">Would you trust this birthday cake? 🎂</h2>
+            <div class="gift-img video-gift" id="gift-img-cake">
+                <video
+                     id="cake-video"
+                     class="hover-video"
+                     autoplay
+                     loop
+                     muted>
+                     <source src="images/cake.mp4">
+                     </video>
+                     
+            </div>
+        </div>
+        
+         <div class="gift-section">
+            <h2 class="gift-title">Would this become the party anthem? 🎵</h2>
+            <div class="gift-img video-gift" id="gift-img-song">
+                <video
+                    id="song-video"
+                    class="hover-video"
+                    autoplay
+                    muted
+                    loop>
+                    <source src="./images/anthem.mp4" type="video/mp4">
+                </video>
+            </div>
+            <script>
+
+    const giftBox = document.getElementById("gift-img-song")
+
+    const songVideo = document.getElementById("song-video")
+
+    giftBox.addEventListener("mouseenter", function() {
+
+        songVideo.muted = false
+
+    })
+
+    giftBox.addEventListener("mouseleave", function() {
+
+        songVideo.muted = true
+
+    })
+
+</script>
+        </div>
+        
+        <p id="footer">Want to create your own Birthday GIFt site? Take <a href="https://scrimba.com/learn/htmlandcss" target="_blank">this HTML & CSS course.</a></p>
+        
+    </body>
+</html>
