@@ -66,7 +66,7 @@
                     autoplay
                     muted
                     loop>
-                    <source src="./images/anthem.mp4" type="video/mp4">
+                    <source src="/images/anthem.mp4" type="video/mp4">
                 </video>
             </div>
             <script>
@@ -75,13 +75,15 @@
 
     const songVideo = document.getElementById("song-video")
 
-    giftBox.addEventListener("mouseenter", function() {
+    giftBox.addEventListener("click", function() {
 
+    if (songVideo.muted) {   
+        
         songVideo.muted = false
-
-    })
-
-    giftBox.addEventListener("mouseleave", function() {
+        songVideo.volum = 0.3
+        songVideo.play()
+       }
+    else {
 
         songVideo.muted = true
 
